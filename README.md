@@ -7,6 +7,8 @@ A web page that calculates Body Mass Index from height and weight and shows the 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Status](https://img.shields.io/badge/status-learning%20project-lightgrey?style=flat)
 
+**Live demo:** https://parthu0030.github.io/bmi-calculator/
+
 ## Overview
 
 A beginner DOM-manipulation project in plain HTML, CSS and JavaScript with no build step.
